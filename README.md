@@ -18,10 +18,9 @@ Client-facing portfolio montage: six website projects with live screenshots, cli
 |---|---------|--------|----------|
 | 01 | Soarse Lab | Live | soarselab.com |
 | 02 | SoarseIT | Live | soarseit.com |
-| 03 | Innovant Grants | Redesign · in build | redesign-mocha.vercel.app |
-| 04 | Innovant Academy | Redesign · client-approved | `demos/` |
-| 05 | Arise | Concept | `demos/` |
-| 06 | Expedition: Humanitarian | Live | expeditionhumanitarian.org |
+| 03 | Innovant Academy | Redesign · client-approved | `demos/` |
+| 04 | Arise | Concept | `demos/` |
+| 05 | Expedition: Humanitarian | Live | expeditionhumanitarian.org |
 
 ## Updating
 
